@@ -24,7 +24,7 @@ export function CalcShell({ children }: { children: ReactNode }) {
   )
 }
 
-export function CalcGrid({ children, cols = 3 }: { children: ReactNode; cols?: 2 | 3 | 4 }) {
+export function CalcGrid({ children, cols = 3 }: { children: ReactNode; cols?:1 | 2 | 3 | 4 }) {
   const colClass = cols === 2 ? 'sm:grid-cols-2' : cols === 4 ? 'sm:grid-cols-4' : 'sm:grid-cols-3'
   return <div className={`grid grid-cols-1 ${colClass} gap-4 mb-6`}>{children}</div>
 }
@@ -75,7 +75,7 @@ export function CalcField({
   )
 }
 
-export function CalcResults({ children, cols = 3 }: { children: ReactNode; cols?: 2 | 3 | 4 }) {
+export function CalcResults({ children, cols = 3 }: { children: ReactNode; cols?: 1 | 2 | 3 | 4 }) {
   const colClass = cols === 2 ? 'sm:grid-cols-2' : cols === 4 ? 'sm:grid-cols-4' : 'sm:grid-cols-3'
   return <div className={`grid grid-cols-1 ${colClass} gap-4`}>{children}</div>
 }
